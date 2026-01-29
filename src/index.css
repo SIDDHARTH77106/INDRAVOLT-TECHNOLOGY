@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Reset + Clean Layout */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: transparent !important;
+  overflow-x: hidden;   /* No horizontal scroll */
+}
+
+/* ⭐ Hide scrollbar completely (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* ⭐ Hide scrollbar (Firefox) */
+* {
+  scrollbar-width: none;
+}
